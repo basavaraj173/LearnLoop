@@ -1,0 +1,8 @@
+{
+  "name": "LearnLoop",
+  "description": "LearnLoop — Explore. Solve. Discover. Repeat. Interactive puzzle-based learning platform with quizzes, daily streaks, achievements, and learning analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
